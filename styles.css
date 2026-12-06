@@ -90,7 +90,9 @@ section.s:first-of-type{border-top:0}
 .legal .meta{color:var(--slate);font-size:15px}
 @media (max-width:880px){
   .wrap{padding:0 22px}
-  .nav{display:none}
+  .top{flex-wrap:wrap;gap:10px 24px;padding:18px 22px 12px;border-bottom:1px solid var(--mist)}
+  .nav{display:flex;flex-wrap:wrap;gap:8px 20px;width:100%;font-size:15.5px}
+  .nav a{padding:4px 0}
   .hero{padding-top:40px}
   .horizon{margin-top:60px}
   section.s{padding:64px 0}
