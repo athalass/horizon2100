@@ -132,3 +132,6 @@ section.s:first-of-type{border-top:0}
 .pr-notes dd{margin:4px 0 0;color:var(--ink)}
 .pr-cta{margin:36px 0 0}
 @media (max-width:640px){.pr-table colgroup,.pr-table thead{display:none}.pr-table tr{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--line);padding:12px 0}.pr-table th,.pr-table td{border:0;padding:2px 8px 2px 0;white-space:normal}.pr-table tbody th{grid-column:1/-1;font-weight:600}.pr-table td:nth-child(2)::before{content:"List: ";font-weight:400;color:var(--slate)}.pr-table td:nth-child(3)::before{content:"Year one with renewal: ";color:var(--slate)}}
+
+.btn-line{background:#fff;color:var(--blue);border:2px solid var(--blue);padding:12px 20px}
+.btn-line:hover{background:#EAF1F7;color:var(--blue)}
