@@ -2,7 +2,7 @@
    FORM_URL: the Google Apps Script web app that stores requests (set once it exists).
    Until then, the form opens an email to info@horizon2100.com with the request filled in. */
 (function () {
-  var FORM_URL = '';
+  var FORM_URL = 'https://script.google.com/macros/s/AKfycbyRJW9xUPqFEra3dUNVpZn7rp_dbtb8dBjob7scooFBVWgsVE4ceoEnQU6q6mzM70l1/exec';
   var TO = 'info@horizon2100.com';
   var f = document.getElementById('req-form'); if (!f) return;
   var note = document.getElementById('req-note'), t0 = Date.now();
